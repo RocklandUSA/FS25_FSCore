@@ -1,10 +1,23 @@
 # Changelog
 
-All notable changes to FSCore are listed here. FSCore is distributed only through the GIANTS ModHub; a version listed here is available once GIANTS has approved and published it.
+All notable changes to FSCore are listed here. FSCore is distributed through the GIANTS ModHub: [FSCore on ModHub](https://www.farming-simulator.com/mod.php?mod_id=364584&title=fs2025).
+
+## 1.0.0.1 - hotfix
+
+A fix update for multiplayer, submitted to ModHub as an update. Until it is published there, download it here: [FSCore 1.0.0.1 (Google Drive)](https://drive.google.com/file/d/1Kkf0JtPMEv5sLSAy9Ok2IZ4-b-78tttp/view?usp=drive_link). Players joining a server that runs 1.0.0.1 need the same file in their own mods folder.
+
+### Changes & Improvements
+
+- Fixed: trash cans, bins and dumpsters on the map can now be searched on multiplayer servers (they answered "Cannot salvage right now: not_ready"). The anti-cheat check on bin searches now confirms that the player is standing at a real bin instead of refusing every bin.
+- Fixed: when the Salvage Buyer cannot finish a sale on a server, the sell screen now says why instead of staying on "Selling...".
+
+### Info
+
+- Installs over 1.0.0.0: servers and saves carry on, nothing to reset.
 
 ## 1.0.0.0 - first ModHub release
 
-Submitted to GIANTS for ModHub review in November 2026 (pending approval). The first public release of FSCore - Rural Life Simulation Framework for Farming Simulator 25: one mod, 50 switchable modules, 44 phone apps, in English, German, Polish and French, for singleplayer, multiplayer and dedicated servers. Full notes: [docs/RELEASE_NOTES_1.0.0.0.md](docs/RELEASE_NOTES_1.0.0.0.md).
+Released on the GIANTS ModHub on 7 December 2026. The first public release of FSCore - Rural Life Simulation Framework for Farming Simulator 25: one mod, 50 switchable modules, 44 phone apps, in English, German, Polish and French, for singleplayer, multiplayer and dedicated servers. Full notes: [docs/RELEASE_NOTES_1.0.0.0.md](docs/RELEASE_NOTES_1.0.0.0.md).
 
 ### Main systems
 

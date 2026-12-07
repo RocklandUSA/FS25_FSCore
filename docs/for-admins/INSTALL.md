@@ -3,7 +3,7 @@
 ## Requirements
 
 - Farming Simulator 25 on PC or Mac with the latest game update (1.25.1 or newer), on the server and on every player's game.
-- The same FSCore version on the server and on every client. Players who join a dedicated server download it from the ModHub like any other mod.
+- The same FSCore version on the server and on every client. Players who join download a ModHub version from the ModHub like any other mod. A version that is not on ModHub (such as the [1.0.0.1 hotfix](../../README.md#hotfix-1001) before its ModHub release) must be in every player's own mods folder.
 - Optional: the game console, only if you want to use the console commands. Nothing in FSCore requires it.
 
 ## Install
