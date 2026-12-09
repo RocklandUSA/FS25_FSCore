@@ -1,6 +1,6 @@
 # FSCore 1.0.0.0 - Release Notes
 
-**Status:** released on the GIANTS ModHub on 7 December 2026: [FSCore on ModHub](https://www.farming-simulator.com/mod.php?mod_id=364584&title=fs2025). A multiplayer hotfix, 1.0.0.1, is listed in the [changelog](../CHANGELOG.md).
+**Status:** released on the GIANTS ModHub on 7 December 2026: [FSCore on ModHub](https://www.farming-simulator.com/mod.php?mod_id=364584&title=fs2025). A multiplayer hotfix, 1.0.0.2, is listed in the [changelog](../CHANGELOG.md).
 
 FSCore - Rural Life Simulation Framework turns a Farming Simulator 25 save into a living town. Your farm is only the beginning: you are a person in the town, with a phone, a wage, a home, a reputation and neighbours to build with.
 

@@ -2,9 +2,23 @@
 
 All notable changes to FSCore are listed here. FSCore is distributed through the GIANTS ModHub: [FSCore on ModHub](https://www.farming-simulator.com/mod.php?mod_id=364584&title=fs2025).
 
-## 1.0.0.1 - hotfix
+## 1.0.0.2 - hotfix
 
-A fix update for multiplayer, submitted to ModHub as an update. Until it is published there, download it here: [FSCore 1.0.0.1 (Google Drive)](https://drive.google.com/file/d/1Kkf0JtPMEv5sLSAy9Ok2IZ4-b-78tttp/view?usp=drive_link). Players joining a server that runs 1.0.0.1 need the same file in their own mods folder.
+A fix update for multiplayer, submitted to ModHub as an update. It replaces 1.0.0.1, which never reached ModHub. Until it is published there, download it here: [FSCore 1.0.0.2 (Google Drive)](https://drive.google.com/file/d/1Kkf0JtPMEv5sLSAy9Ok2IZ4-b-78tttp/view?usp=drive_link). Players joining a server that runs 1.0.0.2 need the same file in their own mods folder.
+
+### Changes & Improvements
+
+- Fixed: a Giggit delivery comes back on your phone when you rejoin a server in the middle of it. Before, the phone showed no delivery, no drop-off and no way to cancel, and every new gig was refused as "already active" until the job timed out. The server now sends your running delivery when you join, open the Giggit app or are refused a gig as "already active".
+- Includes both 1.0.0.1 fixes below.
+
+### Info
+
+- Made for game patch 1.26 (modDesc descVersion 117).
+- Installs over 1.0.0.0 or 1.0.0.1: servers and saves carry on, nothing to reset.
+
+## 1.0.0.1 - hotfix (replaced by 1.0.0.2)
+
+A fix update for multiplayer. It was replaced by 1.0.0.2 before it reached ModHub; the download link now gives 1.0.0.2.
 
 ### Changes & Improvements
 
