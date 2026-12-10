@@ -2,9 +2,34 @@
 
 All notable changes to FSCore are listed here. FSCore is distributed through the GIANTS ModHub: [FSCore on ModHub](https://www.farming-simulator.com/mod.php?mod_id=364584&title=fs2025).
 
-## 1.0.0.2 - hotfix
+## 1.0.0.3 - hotfix
 
-A fix update for multiplayer, submitted to ModHub as an update. It replaces 1.0.0.1, which never reached ModHub. Until it is published there, download it here: [FSCore 1.0.0.2 (Google Drive)](https://drive.google.com/file/d/1Kkf0JtPMEv5sLSAy9Ok2IZ4-b-78tttp/view?usp=drive_link). Players joining a server that runs 1.0.0.2 need the same file in their own mods folder.
+Your reports and ideas from the last few days, as a download: [FSCore 1.0.0.3 (Google Drive)](https://drive.google.com/file/d/1Kkf0JtPMEv5sLSAy9Ok2IZ4-b-78tttp/view?usp=drive_link). The 1.0.0.2 update is still in review at GIANTS; everything below comes to ModHub with FSCore 1.1.0.0 in January. Players joining a server that runs 1.0.0.3 need the same file in their own mods folder.
+
+### New Features
+
+- Move your own money into your farm: Phone > Finances > Transfer > To my farm (current, savings or business account into the farm you belong to; one way only; admins can switch it off in the Economy settings).
+- Building: hold the left mouse button to keep working - the hammer, trowel, saw and roller keep swinging at their normal pace.
+
+### Changes & Improvements
+
+- Redrawn: more than 200 item icons in the base game's icon style.
+- Fixed: farm wages could stay paused for a whole shift on a server; fields your farm has a contract on count as your farm's ground; every clock-out notes paused minutes and why (Farm Manager > Activity).
+- Fixed: the vehicle rental kiosk could throw a Lua error ("attempt to index nil with 'price'") when its vehicle list in your settings folder was missing or empty - the built-in vehicles are used then.
+- Fixed: the rental kiosk took money for a vehicle you weren't licensed to drive - it now shows what you need and never charges.
+- Fixed: a Giggit parcel could wait inside a production building - it is now placed on open ground outside.
+- Fixed: Cleanup gigs on a map without a junk dump - they now appear once an admin places one (Map Essentials > Junk dumps), with a clear message instead of "Draw a Junk Dump zone first".
+- Fixed: taking bin finds with 1 / 2 also switched your hand tool (chainsaw, flashlight).
+- Fixed: food stored in a locker or container came back fully fresh - it keeps its condition.
+- Fixed: the RIB 400 E electric outboard was silent.
+
+### Info
+
+- Made for game patch 1.26. Installs over 1.0.0.0, 1.0.0.1 or 1.0.0.2: servers and saves carry on, nothing to reset.
+
+## 1.0.0.2 - hotfix (submitted to ModHub; download replaced by 1.0.0.3)
+
+A fix update for multiplayer, submitted to ModHub as an update. It replaces 1.0.0.1, which never reached ModHub. The Google Drive download now gives 1.0.0.3, which includes everything in 1.0.0.2.
 
 ### Changes & Improvements
 

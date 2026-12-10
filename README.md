@@ -23,17 +23,15 @@
 
 **Status:** FSCore **1.0.0.0** is out on the GIANTS ModHub (released 7 December 2026): **[download FSCore on ModHub](https://www.farming-simulator.com/mod.php?mod_id=364584&title=fs2025)**. This repository holds the documentation and the public issue tracker. It does not contain the mod itself.
 
-## Hotfix 1.0.0.2
+## Hotfix 1.0.0.3
 
 > [!IMPORTANT]
-> **Giggit deliveries after rejoining a server.** If you left a server in the middle of a Giggit delivery and joined again, your phone showed no delivery, no drop-off and no way to cancel, and every new gig was refused as "already active" until the job timed out. Players on the Journey's delivery step were stuck there. 1.0.0.2 sends your running delivery back to your phone when you join. We're sorry, and thank you to everyone who reported it.
+> **Your reports and ideas, in one download.** New: **move your own money into your farm** (Phone > Finances > Transfer > To my farm), **hold the left mouse button to keep building**, and **more than 200 redrawn item icons**. Fixed: farm wages on contracts, the rental kiosk Lua error, rentals you weren't licensed for (no more paying first), Giggit parcels inside buildings, Cleanup gigs without a junk dump, bin finds switching your hand tool, locker food freshness and the silent electric outboard. Full list in the [changelog](CHANGELOG.md). Thank you to everyone who reported and suggested.
 >
-> 1.0.0.2 also has both 1.0.0.1 fixes: trash can, bin and dumpster searches on servers, and the Salvage Buyer answer. It replaces 1.0.0.1.
->
-> **[Download FSCore 1.0.0.2 (Google Drive)](https://drive.google.com/file/d/1Kkf0JtPMEv5sLSAy9Ok2IZ4-b-78tttp/view?usp=drive_link)** and replace `FS25_FSCore.zip` in your mods folder with it. Made for game patch 1.26, so update your game first.
+> **[Download FSCore 1.0.0.3 (Google Drive)](https://drive.google.com/file/d/1Kkf0JtPMEv5sLSAy9Ok2IZ4-b-78tttp/view?usp=drive_link)** and replace `FS25_FSCore.zip` in your mods folder with it. Made for game patch 1.26, so update your game first.
 > - **Servers:** stop the server, replace the zip in its mods folder and start it again.
-> - **Players joining a server that runs 1.0.0.2** need the same file in their own mods folder. The game only downloads ModHub versions for you.
-> - Saves carry on; nothing needs to be reset. The update has been submitted to ModHub; once it is out there, the ModHub version replaces this download.
+> - **Players joining a server that runs 1.0.0.3** need the same file in their own mods folder. The game only downloads ModHub versions for you.
+> - Saves carry on; nothing needs to be reset. Everything here comes to ModHub with FSCore 1.1.0.0 in January.
 
 ## Screenshots
 
@@ -54,7 +52,7 @@
 ## Quick facts
 
 - **Game:** Farming Simulator 25 on PC or Mac, with the latest game update (1.25.1 or newer)
-- **Version:** 1.0.0.0 on [ModHub](https://www.farming-simulator.com/mod.php?mod_id=364584&title=fs2025), hotfix 1.0.0.2 [above](#hotfix-1002) (see the [changelog](CHANGELOG.md))
+- **Version:** 1.0.0.0 on [ModHub](https://www.farming-simulator.com/mod.php?mod_id=364584&title=fs2025), hotfix 1.0.0.3 [above](#hotfix-1003) (see the [changelog](CHANGELOG.md))
 - **Author:** RocklandUSA Gaming
 - **Modes:** singleplayer, player-hosted multiplayer and dedicated servers
 - **Languages:** English, German, Polish and French (FSCore follows the game's language)
@@ -122,7 +120,7 @@ All bindings can be changed in the game's control settings. More in the [player 
 
 ## Installation
 
-1. Open the in-game ModHub, search for **FSCore** and download it, or download the zip from the [ModHub website](https://www.farming-simulator.com/mod.php?mod_id=364584&title=fs2025) and put it (do not extract it) in your mods folder. Playing on a multiplayer server? Use the [1.0.0.2 hotfix](#hotfix-1002) until it is on ModHub. Mods folder:
+1. Open the in-game ModHub, search for **FSCore** and download it, or download the zip from the [ModHub website](https://www.farming-simulator.com/mod.php?mod_id=364584&title=fs2025) and put it (do not extract it) in your mods folder. Playing on a multiplayer server? Use the [1.0.0.3 hotfix](#hotfix-1003). Mods folder:
    - Windows: `Documents\My Games\FarmingSimulator2025\mods\`
    - Mac: `~/Library/Application Support/FarmingSimulator2025/mods/`
 2. Enable the mod when you create or load a save.
