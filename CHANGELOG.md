@@ -2,7 +2,40 @@
 
 All notable changes to FSCore are listed here. FSCore is distributed through the GIANTS ModHub: [FSCore on ModHub](https://www.farming-simulator.com/mod.php?mod_id=364584&title=fs2025).
 
-## 1.0.0.3 - hotfix
+## 1.0.0.4 - hotfix
+
+**You reported it, we fixed it.** Every fix below started as a report from one of you, most of them within 24 hours: [FSCore 1.0.0.4 (Google Drive)](https://drive.google.com/file/d/1Kkf0JtPMEv5sLSAy9Ok2IZ4-b-78tttp/view?usp=drive_link). Everything here comes to ModHub with FSCore 1.1.0.0 in January. Players joining a server that runs 1.0.0.4 need the same file in their own mods folder.
+
+### Your reports, fixed
+
+- **"I can't fetch from the wood beam pallet"** (house building, single player): in single player your game is also the server - the part was picked up, but your own screen was never told, so the card kept saying *Fetch it first*. The part now lands in your hands (single player and the host of a hosted game).
+- **"When I remove Map NPCs it also removes this building"** (Hof Bergmann): the check went by object names and the map's vehicle selling point looked like a character. Only real characters are removed now; selling points, placed buildings and anything building-sized always stay.
+- **Floating heads** since game patch 1.26: the patch loads an NPC's head and face a few seconds after the map. FSCore looks again in the first minute and removes the whole character.
+- **"Already mowed grass in the highlighted area is preventing the mower from cutting"** (Shiftit mowing): every green block your running mower passes over counts now, so a job always finishes.
+- **"Can't access the lawn - the gate is locked because you're not the owner"** (Shiftit lawn jobs): while you have a lawn job at a home, you can open and close its gates.
+- **"I tried that and couldn't get close enough"** (refuse route): a dumpster joins a route only when the truck has a clear lane to drive its forks in.
+- **"One item was inside a building that I could not open"** (Cleanup gig, Zielonka): Cleanup gig junk and scavenger hunt finds never spawn indoors (a roof overhead or walls all round).
+- **"Only 12 of 16 backpack slots at 5120 x 2160"** ([#3](https://github.com/RocklandUSA/FS25_FSCore/issues/3)): the backpack, crate and Workbench grids show every slot on any screen shape.
+- **"Laggy":** a home-yard clean-up search that caused a small freeze every 5 seconds now works in small steps.
+
+### New Features
+
+- Seven new languages: Spanish, Italian, Brazilian Portuguese ([#1](https://github.com/RocklandUSA/FS25_FSCore/issues/1)), Dutch, Czech, Hungarian and Chinese (Simplified) - 11 in all; licence class names in your language too.
+- Bin finds open like a locker: your backpack on the left, the bin's finds on the right.
+- Mining: hold the left mouse button to keep swinging the pickaxe or running the rock drill.
+
+### Changes & Improvements
+
+- Houses go on building lots: a new house needs an empty building lot you own or hold the keys to (buy one from the Town Hall). Farm fields don't count.
+- Backyard builds (shed, raised beds, compost bin, log store, pergola, chicken coop, greenhouse) go in the yard of a home or lot you hold the keys to.
+- The store only sells what you can use: plans and kits need a lot, garden supplies need a raised bed or greenhouse, chicken feed needs a coop, drill bits need the rock drill's Mining level. A kit unlocks as soon as its plan is set out. Existing builds stay where they are.
+- Redrawn: the Pet Shelter's dogs, bed, bowl and ball in the new icon style.
+
+### Info
+
+- Made for game patch 1.26. Installs over 1.0.0.0 to 1.0.0.3: servers and saves carry on, nothing to reset.
+
+## 1.0.0.3 - hotfix (download replaced by 1.0.0.4)
 
 Your reports and ideas from the last few days, as a download: [FSCore 1.0.0.3 (Google Drive)](https://drive.google.com/file/d/1Kkf0JtPMEv5sLSAy9Ok2IZ4-b-78tttp/view?usp=drive_link). The 1.0.0.2 update is still in review at GIANTS; everything below comes to ModHub with FSCore 1.1.0.0 in January. Players joining a server that runs 1.0.0.3 need the same file in their own mods folder.
 
