@@ -1,10 +1,12 @@
 # Changelog
 
+Every version with its download and notes is also on the [Releases page](https://github.com/RocklandUSA/FS25_FSCore/releases).
+
 All notable changes to FSCore are listed here. FSCore is distributed through the GIANTS ModHub: [FSCore on ModHub](https://www.farming-simulator.com/mod.php?mod_id=364584&title=fs2025).
 
 ## 1.0.0.4 - hotfix
 
-**You reported it, we fixed it.** Every fix below started as a report from one of you, most of them within 24 hours: [FSCore 1.0.0.4 (Google Drive)](https://drive.google.com/file/d/1Kkf0JtPMEv5sLSAy9Ok2IZ4-b-78tttp/view?usp=drive_link). Everything here comes to ModHub with FSCore 1.1.0.0 in January. Players joining a server that runs 1.0.0.4 need the same file in their own mods folder.
+**You reported it, we fixed it.** Every fix below started as a report from one of you, most of them within 24 hours: [FSCore 1.0.0.4 on GitHub](https://github.com/RocklandUSA/FS25_FSCore/releases/latest) (backup: [Google Drive](https://drive.google.com/file/d/1Kkf0JtPMEv5sLSAy9Ok2IZ4-b-78tttp/view?usp=drive_link)). Everything here comes to ModHub with FSCore 1.1.0.0 in January. Players joining a server that runs 1.0.0.4 need the same file in their own mods folder.
 
 ### Your reports, fixed
 
