@@ -47,7 +47,7 @@
 |---|---|
 | **[I'm a Player](docs/for-players/)** | What FSCore adds, your first session, the phone and its apps, homes, jobs, the keys to know |
 | **[I'm a Server Admin](docs/for-admins/)** | Install, first start, map setup and community projects, every setting, every console command, troubleshooting |
-| **[I'm a Modder](docs/for-modders/)** | How other mods can talk to FSCore through its public API |
+| **[I'm a Modder](docs/for-modders/)** | **Create for FSCore:** make your mod FSCore Compatible - simple examples for every engine, a complete example mod and the icon template |
 
 ## Quick facts
 
@@ -141,7 +141,7 @@ Bugs from 1.0.0.0 are fixed first.
 
 ## License
 
-FSCore is closed source and is distributed only through the official GIANTS ModHub. See [LICENSE](LICENSE) for the terms. Other mods may integrate with FSCore through its public API; see the [modder notes](docs/for-modders/).
+FSCore is closed source and is distributed only through the official GIANTS ModHub. See [LICENSE](LICENSE) for the terms. Other mods may integrate with FSCore through its public API; see [Create for FSCore - Guide for Modders](docs/for-modders/).
 
 ## Community and support
 
