@@ -47,7 +47,7 @@
 |---|---|
 | **[I'm a Player](docs/for-players/)** | What FSCore adds, your first session, the phone and its apps, homes, jobs, the keys to know |
 | **[I'm a Server Admin](docs/for-admins/)** | Install, first start, map setup and community projects, every setting, every console command, troubleshooting |
-| **[I'm a Modder](docs/for-modders/)** | **Create for FSCore:** make your mod FSCore Compatible - simple examples for every engine, a complete example mod and the icon template |
+| **[I'm a Modder](docs/for-modders/)** | **Create for FSCore:** make your mod FSCore Compatible - simple examples for every engine, a complete example mod, the icon template and a [3-minute video](https://youtu.be/jOBdaf2AE3k) |
 
 ## Quick facts
 

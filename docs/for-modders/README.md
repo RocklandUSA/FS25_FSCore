@@ -4,6 +4,10 @@ Plug your Farming Simulator 25 mod into FSCore's backpack, stores, money, skills
 
 Also on the website: **[fscore.gg/modders](https://fscore.gg/modders/)**
 
+**Watch the video (3 min):** we build the Lemonade Stand example mod step by step - backpack item, store shelf, F9 menu, walk-up prompt, server sale and phone text.
+
+[![Make Your Mod FSCore Compatible - watch on YouTube](https://img.youtube.com/vi/jOBdaf2AE3k/maxresdefault.jpg)](https://youtu.be/jOBdaf2AE3k)
+
 **New here?** Read [Quick start](01-start.md), then download the [Lemonade Stand example mod](../../examples/FS25_FSCoreLemonadeStand/): a complete, working FSCore companion mod with comments on every step.
 
 **Your icon:** use the [FSCore Compatible icon templates](18-branding.md): the FSCore logo in the corner and a ring colour for your mod's category.

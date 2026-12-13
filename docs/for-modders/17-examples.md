@@ -4,7 +4,7 @@
 
 **Lemonade Stand** is a small, complete mod that plugs into **seven FSCore engines** at once. Download it, try it in game, then copy it as the start of your own mod.
 
-**[Download FS25_FSCoreLemonadeStand.zip](https://fscore.gg/downloads/FS25_FSCoreLemonadeStand.zip)** · [Source on GitHub](../../examples/FS25_FSCoreLemonadeStand/)
+**[Download FS25_FSCoreLemonadeStand.zip](https://fscore.gg/downloads/FS25_FSCoreLemonadeStand.zip)** · [Source on GitHub](../../examples/FS25_FSCoreLemonadeStand/) · **[Watch it built on YouTube](https://youtu.be/jOBdaf2AE3k)**
 
 Free to copy and change, for any mod of your own.
 
