@@ -31,7 +31,7 @@
 > **[⬇️ Download FSCore 1.0.0.4](https://github.com/RocklandUSA/FS25_FSCore/releases/latest)** (`FS25_FSCore.zip` under *Assets*; backup: [Google Drive](https://drive.google.com/file/d/1Kkf0JtPMEv5sLSAy9Ok2IZ4-b-78tttp/view?usp=drive_link)) and replace `FS25_FSCore.zip` in your mods folder with it (don't unzip it). Made for game patch 1.26, so update your game first.
 > - **Servers:** stop the server, replace the zip in its mods folder and start it again.
 > - **Players joining a server that runs 1.0.0.4** need the same file in their own mods folder. The game only downloads ModHub versions for you.
-> - Saves carry on; nothing needs to be reset. Everything here comes to ModHub with FSCore 1.1.0.0 in January.
+> - Saves carry on; nothing needs to be reset.
 
 ## Screenshots
 
@@ -125,19 +125,6 @@ All bindings can be changed in the game's control settings. More in the [player 
    - Mac: `~/Library/Application Support/FarmingSimulator2025/mods/`
 2. Enable the mod when you create or load a save.
 3. For dedicated servers see the [server installation guide](docs/for-admins/INSTALL.md).
-
-## Planned for 1.1 (not in 1.0.0.0)
-
-These are ideas for the next update, aiming for about two weeks after the 1.0.0.0 submission. They are **planned, not promised**, and none of them is in 1.0.0.0. Tell us on [Discord](https://discord.gg/xd9B6uSEjV) what you would play first.
-
-- **Community and town:** the Fire Station and Public Works as community projects with their own jobs; a new package of community projects; a more detailed Co-op Grain Elevator; more detailed tower-crane operation with loads arriving by truck
-- **New Shiftit jobs:** utility bucket truck, storm clean-up, old barn demolition, heavy haul, forestry jobs, crop dusting by helicopter with a new licence
-- **Homes:** backyard swimming pool and pool furniture, a backyard horse stable
-- **Farming and land:** buying farmland through Real Estate, neighbours working the unsold fields, precision farming support
-- **Fun:** swimming underwater, fish record trophies per species
-- **Under the hood:** a smaller download, a smoother server start-up, map layouts for popular community maps
-
-Bugs from 1.0.0.0 are fixed first.
 
 ## License
 
