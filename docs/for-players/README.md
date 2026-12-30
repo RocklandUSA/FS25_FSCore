@@ -6,7 +6,7 @@ Not everything below is on every server: each feature is a module the administra
 
 ## Your first session
 
-1. **Create your character.** The character creator asks for a first and last name, a date of birth and a specialisation (Crop Farmer, Rancher, Forester, Mechanic, Trucker or Business Owner). These are your in-game character's details, so make them up. Each specialisation gives a small perk, such as extra XP in its skill or a licence at half price. On a server you also read the server's name and house rules here.
+1. **Create your character.** The character creator asks for a first and last name, a date of birth and a specialisation (Crop Farmer, Rancher, Forester, Mechanic, Trucker, Business Owner, Angler or Miner). These are your in-game character's details, so make them up. Each specialisation gives a small perk, such as extra XP in its skill or a licence at half price. On a server you also read the server's name and house rules here.
 2. **Meet your phone.** Press **/** (slash, or the numpad divide key) to open it.
 3. **Open the Journey app.** It is pinned for new players: a first-day checklist that teaches FSCore by doing, with a small welcome grant and Community XP for each step, from reading the welcome board to your first job. Each step can set a map marker for you. Experienced players can skip it.
 4. **Earn your first money.** Giggit gigs, Farm Eats deliveries, Shiftit company shifts, fishing and scavenging get you going until a farm hires you.
