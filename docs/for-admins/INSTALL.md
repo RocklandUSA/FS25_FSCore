@@ -2,13 +2,13 @@
 
 ## Requirements
 
-- Farming Simulator 25 on PC or Mac with the latest game update (1.26 or newer for the 1.0.0.4 hotfix), on the server and on every player's game.
-- The same FSCore version on the server and on every client. Players who join download a ModHub version from the ModHub like any other mod. A version that is not on ModHub (such as the [1.0.0.4 hotfix](../../README.md#hotfix-1004)) must be in every player's own mods folder.
+- Farming Simulator 25 on PC or Mac with the latest game update (1.26 or newer), on the server and on every player's game.
+- The same FSCore version on the server and on every client. Players who join download a ModHub version from the ModHub like any other mod. A version that is not on ModHub (such as the [latest GitHub release](https://github.com/RocklandUSA/FS25_FSCore/releases/latest)) must be in every player's own mods folder.
 - Optional: the game console, only if you want to use the console commands. Nothing in FSCore requires it.
 
 ## Install
 
-1. Download **FSCore** from the GIANTS ModHub (in game or on the ModHub website) and place the zip (do not extract it) in the server's mods folder.
+1. Download `FS25_FSCore.zip` from the [latest GitHub release](https://github.com/RocklandUSA/FS25_FSCore/releases/latest) (ModHub usually has an older version) and place the zip (do not extract it) in the server's mods folder.
 2. Enable the mod in the server panel or when you create or load the save.
 3. Start the server (or load your save in singleplayer).
 

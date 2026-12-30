@@ -10,7 +10,8 @@
 </p>
 
 <p align="center">
-  <a href="https://www.farming-simulator.com/mod.php?mod_id=364584&title=fs2025"><strong>Download on ModHub</strong></a> ·
+  <a href="https://github.com/RocklandUSA/FS25_FSCore/releases/latest"><strong>Download the latest version</strong></a> ·
+  <a href="https://www.farming-simulator.com/mod.php?mod_id=364584&title=fs2025">ModHub</a> ·
   <a href="https://fscore.gg/"><strong>fscore.gg</strong></a> ·
   <a href="https://discord.gg/xd9B6uSEjV">Discord</a> ·
   <a href="https://www.youtube.com/@FSCoreFramework">YouTube</a> ·
@@ -21,16 +22,18 @@
 
 ---
 
-**Status:** FSCore **1.0.0.0** is out on the GIANTS ModHub (released 7 December 2026): **[download FSCore on ModHub](https://www.farming-simulator.com/mod.php?mod_id=364584&title=fs2025)**. This repository holds the documentation and the public issue tracker. It does not contain the mod itself.
+**Status:** the newest version is FSCore **1.0.1.0**: **[download it from GitHub Releases](https://github.com/RocklandUSA/FS25_FSCore/releases/latest)**. FSCore is also [on the GIANTS ModHub](https://www.farming-simulator.com/mod.php?mod_id=364584&title=fs2025), where updates arrive later. This repository holds the documentation, the downloads and the public issue tracker, not the source code.
 
-## Hotfix 1.0.0.4
+## Latest version: 1.0.1.0
 
 > [!IMPORTANT]
-> **You reported it, we fixed it.** Every fix in this hotfix started as one of your reports, most of them within 24 hours. Fixed: **building in single player** (parts can be picked up at their pallet again), **Remove Map NPCs** keeps buildings and leaves **no more floating heads**, Shiftit **mowing** jobs always finish and the crew can open **lawn gates**, refuse routes skip **dumpsters** the truck can't reach, job items never spawn **inside buildings**, and **ultrawide** screens show every backpack slot ([#3](https://github.com/RocklandUSA/FS25_FSCore/issues/3)). New: **seven new languages** including Brazilian Portuguese ([#1](https://github.com/RocklandUSA/FS25_FSCore/issues/1)), bin finds that open like a locker, hold to dig, houses on building lots and a store that only sells what you can use. Every version and its notes: [Releases](https://github.com/RocklandUSA/FS25_FSCore/releases) and the [changelog](CHANGELOG.md) and on [fscore.gg](https://fscore.gg/news/changelog/).
+> **[⬇️ Download the latest FSCore](https://github.com/RocklandUSA/FS25_FSCore/releases/latest)** (`FS25_FSCore.zip` under *Assets*). This is the version to use for single player, for hosting your own game and for servers. ModHub gets each update after GIANTS has reviewed it, so the version there is usually older (1.0.0.0 right now).
 >
-> **[⬇️ Download FSCore 1.0.0.4](https://github.com/RocklandUSA/FS25_FSCore/releases/latest)** (`FS25_FSCore.zip` under *Assets*; backup: [Google Drive](https://drive.google.com/file/d/1Kkf0JtPMEv5sLSAy9Ok2IZ4-b-78tttp/view?usp=drive_link)) and replace `FS25_FSCore.zip` in your mods folder with it (don't unzip it). Made for game patch 1.26, so update your game first.
+> - Put `FS25_FSCore.zip` in your mods folder and replace the old one. Don't unzip it, and skip the two "Source code" links.
+> - Made for game patch 1.26, so update your game first.
+> - If the game offers an update for FSCore in the mod list, don't take it: it would put the older ModHub version back.
 > - **Servers:** stop the server, replace the zip in its mods folder and start it again.
-> - **Players joining a server that runs 1.0.0.4** need the same file in their own mods folder. The game only downloads ModHub versions for you.
+> - **Players joining a server** need the same version the server runs, in their own mods folder. The game only downloads ModHub versions for you.
 > - Saves carry on; nothing needs to be reset.
 
 ## Screenshots
@@ -51,11 +54,11 @@
 
 ## Quick facts
 
-- **Game:** Farming Simulator 25 on PC or Mac, with the latest game update (1.25.1 or newer)
-- **Version:** 1.0.0.0 on [ModHub](https://www.farming-simulator.com/mod.php?mod_id=364584&title=fs2025), hotfix 1.0.0.4 [above](#hotfix-1004) (see the [changelog](CHANGELOG.md))
+- **Game:** Farming Simulator 25 on PC or Mac, with the latest game update (1.26 or newer)
+- **Version:** 1.0.1.0 on [GitHub Releases](https://github.com/RocklandUSA/FS25_FSCore/releases/latest), 1.0.0.0 on [ModHub](https://www.farming-simulator.com/mod.php?mod_id=364584&title=fs2025) (every version with its notes: [Releases](https://github.com/RocklandUSA/FS25_FSCore/releases))
 - **Author:** RocklandUSA Gaming
 - **Modes:** singleplayer, player-hosted multiplayer and dedicated servers
-- **Languages:** English, German, Polish and French (FSCore follows the game's language)
+- **Languages:** 18, including English, German, French, Polish, Spanish, Italian and Brazilian Portuguese (FSCore follows the game's language)
 - **Setup:** none to start playing. On the base-game maps the town is ready on the first load; no console command is ever required
 - **Modules:** 50 module switches on the FSCore Settings page. Want only fishing and dogs? Turn the rest off
 
@@ -120,7 +123,7 @@ All bindings can be changed in the game's control settings. More in the [player 
 
 ## Installation
 
-1. Open the in-game ModHub, search for **FSCore** and download it, or download the zip from the [ModHub website](https://www.farming-simulator.com/mod.php?mod_id=364584&title=fs2025) and put it (do not extract it) in your mods folder. Playing on a multiplayer server? Use the [1.0.0.4 hotfix](#hotfix-1004). Mods folder:
+1. Download `FS25_FSCore.zip` from the [latest GitHub release](https://github.com/RocklandUSA/FS25_FSCore/releases/latest) and put it (do not extract it) in your mods folder. The in-game ModHub has FSCore too, but usually an older version. Joining a multiplayer server? Use the same version the server runs. Mods folder:
    - Windows: `Documents\My Games\FarmingSimulator2025\mods\`
    - Mac: `~/Library/Application Support/FarmingSimulator2025/mods/`
 2. Enable the mod when you create or load a save.
@@ -128,7 +131,7 @@ All bindings can be changed in the game's control settings. More in the [player 
 
 ## License
 
-FSCore is closed source and is distributed only through the official GIANTS ModHub. See [LICENSE](LICENSE) for the terms. Other mods may integrate with FSCore through its public API; see [Create for FSCore - Guide for Modders](docs/for-modders/).
+FSCore is closed source and is distributed only through the official GIANTS ModHub and our own [GitHub Releases](https://github.com/RocklandUSA/FS25_FSCore/releases). See [LICENSE](LICENSE) for the terms. Other mods may integrate with FSCore through its public API; see [Create for FSCore - Guide for Modders](docs/for-modders/).
 
 ## Community and support
 

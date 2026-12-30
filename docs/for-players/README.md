@@ -57,6 +57,7 @@ Other actions depend on where you are (building, decorating, the arcade, the cra
 ## Things worth knowing
 
 - **Your money is yours.** Cash, your bank accounts and your loans belong to your character. The farm account is the normal Farming Simulator account. ATMs move cash in and out of the bank.
+- **Moving money to your farm.** Open the phone, then **Finances > Transfer > To my farm**. The money comes from your current, savings or business account, so pay cash into an ATM first. It only goes one way: you can't move farm money back to yourself. You need to belong to a farm and to play version 1.0.0.3 or newer, and a server can switch this off.
 - **My ID** (Player Hub, `F6`) shows your ID card with your overall FSCore level, every licence (held, in training, or what it takes to get it) and every skill with its level and title.
 - **Skills and levels.** Everything you do earns XP in nine skill trees: Agronomy, Husbandry, Forestry, Logistics, Mechanical, Business, Community, Angling and Mining. Your overall level shows as a coloured chip on your name tag and in the **Overall** tab of Competitions. Farm work by hand or with helpers also earns Farm Points, farming ranks and medals.
 - **Licences.** You need a Fishing Licence to fish (sold at the general store). When the server switches Equipment Licences on, vehicles need a licence by class: cars for everyone, Ag Operator for farm machines, Truck for road trucks, Forestry for forestry machines. You apply in the phone's Identity app.
