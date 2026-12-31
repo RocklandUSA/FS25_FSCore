@@ -22,9 +22,9 @@
 
 ---
 
-**Status:** the newest version is FSCore **1.0.1.0**: **[download it from GitHub Releases](https://github.com/RocklandUSA/FS25_FSCore/releases/latest)**. FSCore is also [on the GIANTS ModHub](https://www.farming-simulator.com/mod.php?mod_id=364584&title=fs2025), where updates arrive later. This repository holds the documentation, the downloads and the public issue tracker, not the source code.
+**Status:** the newest version is FSCore **1.0.2.19**: **[download it from GitHub Releases](https://github.com/RocklandUSA/FS25_FSCore/releases/latest)**. FSCore is also [on the GIANTS ModHub](https://www.farming-simulator.com/mod.php?mod_id=364584&title=fs2025), where updates arrive later. This repository holds the documentation, the downloads and the public issue tracker, not the source code.
 
-## Latest version: 1.0.1.0
+## Latest version: 1.0.2.19
 
 > [!IMPORTANT]
 > **[⬇️ Download the latest FSCore](https://github.com/RocklandUSA/FS25_FSCore/releases/latest)** (`FS25_FSCore.zip` under *Assets*). This is the version to use for single player, for hosting your own game and for servers. ModHub gets each update after GIANTS has reviewed it, so the version there is usually older (1.0.0.0 right now).
@@ -55,7 +55,7 @@
 ## Quick facts
 
 - **Game:** Farming Simulator 25 on PC or Mac, with the latest game update (1.26 or newer)
-- **Version:** 1.0.1.0 on [GitHub Releases](https://github.com/RocklandUSA/FS25_FSCore/releases/latest), 1.0.0.0 on [ModHub](https://www.farming-simulator.com/mod.php?mod_id=364584&title=fs2025) (every version with its notes: [Releases](https://github.com/RocklandUSA/FS25_FSCore/releases))
+- **Version:** 1.0.2.19 on [GitHub Releases](https://github.com/RocklandUSA/FS25_FSCore/releases/latest), 1.0.0.0 on [ModHub](https://www.farming-simulator.com/mod.php?mod_id=364584&title=fs2025) (every version with its notes: [Releases](https://github.com/RocklandUSA/FS25_FSCore/releases))
 - **Author:** RocklandUSA Gaming
 - **Modes:** singleplayer, player-hosted multiplayer and dedicated servers
 - **Languages:** 18, including English, German, French, Polish, Spanish, Italian and Brazilian Portuguese (FSCore follows the game's language)
@@ -141,5 +141,6 @@ FSCore is closed source and is distributed only through the official GIANTS ModH
 - **Facebook:** [fscoremod](https://www.facebook.com/fscoremod)
 - **Bugs and feature requests:** the [Issues tab](https://github.com/RocklandUSA/FS25_FSCore/issues). Please read [CONTRIBUTING.md](CONTRIBUTING.md) first.
 - **Questions:** the [Discussions tab](https://github.com/RocklandUSA/FS25_FSCore/discussions)
+- **Community guide:** [How to start with FSCore and what catches you out](https://farmsim.gg/fs25-fscore/), by Michael at farmsim.gg
 
 Many thanks to our community for every bug report, every idea and every late night on the server.
