@@ -23,7 +23,7 @@ Community-project rules (shift length, waits, Town Hall pay, crane limits) are n
 |---|---|---|---|---|
 | Module: Boating | Rent boats at the marina and cruise, anchor and fish from the deck. | **ON** | on / off | `enable_boating` |
 | Module: F9 Radial Menu | The F9 radial menu with dog commands, emotes and quick actions. Off: those quick actions are not available (the admin hub keeps its own key). | **ON** | on / off | `enable_radial` |
-| Module: Backpack & Items | The F10 backpack, carried items and dropped items. Fishing, Salvaging, Scavenger, Crafting, Storage Lockers, Shops, Pets and Survival Needs need it: switching it off turns them off too. | **ON** | on / off | `enable_inventory` |
+| Module: Backpack & Items | The F10 backpack, carried items and dropped items. Fishing, Salvaging, Collectibles Hunt, Crafting, Storage Lockers, Shops, Pets and Survival Needs need it: switching it off turns them off too. | **ON** | on / off | `enable_inventory` |
 | Module: Bulletin Board | Community bulletin boards and the Bulletin phone app: posts, notices and listings. | **ON** | on / off | `enable_bulletin` |
 | Module: Cash & ATMs | Pocket cash and the ATMs that move it to and from the bank. Off: there is no pocket cash - every payment goes straight to and from the bank account. | **ON** | on / off | `enable_cash` |
 | Module: Character & ID Card | The character creator on first join and the ID card. Off: players play under their game name. Equipment Licences need it. | **ON** | on / off | `enable_identity` |
@@ -57,7 +57,7 @@ Community-project rules (shift length, waits, Town Hall pay, crane limits) are n
 | Module: Salvaging | Find, collect and sell salvage to the salvage buyer. | **ON** | on / off | `enable_salvaging` |
 | Module: Mining | The underground mine: an entrance with a lift, a maze dug a section at a time, ore veins, pickaxes and the rock drill, headlamps, finds, track and ore carts, the mine forge, the Mining skill and the Mine app. Needs the Backpack. Off: the entrance is not placed and nothing below runs; the dig stays saved. | **ON** | on / off | `enable_mining` |
 | Module: Road Names & GPS | The map's roads get street names: homes and letterboxes get addresses on them, the street you drive on shows under the compass, with turn-by-turn directions and the phone's Navigation app. Off: addresses use area street names and there is no GPS. | **ON** | on / off | `enable_roads` |
-| Module: Scavenger | Search bins and spots for collectibles to sell. | **ON** | on / off | `enable_scavenger` |
+| Module: Collectibles Hunt | Search bins and spots for collectibles to sell. | **ON** | on / off | `enable_scavenger` |
 | Module: Seasonal Street Lights | Map Essentials > SEASONAL: lit decorations on the map's street lights, by theme or by calendar. | **ON** | on / off | `enable_seasonal` |
 | Module: Shops | FSCore shop counters: the general store and food shops. Needs Backpack & Items. | **ON** | on / off | `enable_shops` |
 | Module: Silo Product List | A sorted product list with fill bars at silos and loading stations. Off: the game's own silo dialog. | **ON** | on / off | `enable_silo` |
@@ -128,6 +128,7 @@ Community-project rules (shift length, waits, Town Hall pay, crane limits) are n
 | Eat / Drink Time | How long the hold-to-consume meter takes when eating food or drinking (seconds). Applies to all players. | **Default (5s)** | Fast (3s) / Default (5s) / Relaxed (10s) / Standard (15s) / Slow (25s) / Realistic (45s) | `consume_duration` |
 | Trim Overfilled Troughs | Troughs holding more of a food than its share are cut back to the share when the savegame loads and when this is switched on. The extra food is removed and not refunded. | OFF | on / off | `feed_ratio_trim` |
 | Farm Fridge Size | Slots in each farm's shared fridge. Every member can stock it and take from it; only food, drink and dog food fit, and food in it goes stale at half speed. | **Standard (12 slots)** | Small (8 slots) / Standard (12 slots) / Large (16 slots) / Extra Large (20 slots) / Walk-in (24 slots) | `farm_fridge_slots` |
+| Crates Per Player | How many storage crates one player may have standing around, all sizes together. At the limit a new one stays in the backpack until another is picked up or put in a storage unit. Nobody loses crates they already have. | **20 on servers, off in single player** | No limit / 10 / 20 / 30 / 50 crates | `max_loose_crates` |
 
 ## INTERFACE
 

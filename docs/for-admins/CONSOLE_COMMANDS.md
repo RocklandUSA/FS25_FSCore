@@ -49,7 +49,7 @@ FSCore 1.0.0.0: **437 commands** (323 admin, 114 everyone) in 48 groups.
 - [Reputation and skills](#reputation-and-skills) (5)
 - [Roads and addresses](#roads-and-addresses) (3)
 - [Salvaging](#salvaging) (11)
-- [Scavenger](#scavenger) (15)
+- [Collectibles Hunt](#collectibles-hunt) (15)
 - [Seats and emotes](#seats-and-emotes) (1)
 - [Settings and rules](#settings-and-rules) (11)
 - [Shops and fuel](#shops-and-fuel) (18)
@@ -584,12 +584,12 @@ FSCore 1.0.0.0: **437 commands** (323 admin, 114 everyone) in 48 groups.
 | `fscSalvagingScan` | Admin | Scan map for trash / salvaging / debris containers |
 | `fscSalvagingStatus` | Everyone | Print which inventory + economy providers we resolved |
 
-## Scavenger
+## Collectibles Hunt
 
 | Command | Who | What it does |
 |---|---|---|
 | `fscGnomePreview` | Admin | the current and the new garden gnome side by side in front of you (local visual only). Usage: fscGnomePreview [clear] |
-| `fscScavengerAdmin` | Admin | Toggle the Scavenger admin control panel |
+| `fscScavengerAdmin` | Admin | Toggle the Collectibles Hunt admin control panel |
 | `fscScavengerAuto` | Admin | Automatic seasonal hunts. Usage: fscScavengerAuto [on/off/now] |
 | `fscScavengerCredit` | Admin | credit finds to yourself on the leaderboard. Usage: fscScavengerCredit <typeId> <count> <tag> |
 | `fscScavengerHide` | Admin | Hide every active spawn from the PDA map |
@@ -599,9 +599,9 @@ FSCore 1.0.0.0: **437 commands** (323 admin, 114 everyone) in 48 groups.
 | `fscScavengerReveal` | Admin | Reveal every active spawn on the PDA map |
 | `fscScavengerScan` | Admin | Drop PDA preview hotspots on N legal spawn points (NO spawn). Usage: fscScavengerScan <count> |
 | `fscScavengerScanClear` | Admin | Clear all scan-preview hotspots |
-| `fscScavengerStart` | Admin | Start a scavenger event. Usage: fscScavengerStart [typeId] [count] |
-| `fscScavengerStats` | Everyone | Scavenger leaderboard, running hunts and the last results. Usage: fscScavengerStats [reset] |
-| `fscScavengerStatus` | Everyone | Scavenger status |
+| `fscScavengerStart` | Admin | Start a collectibles hunt. Usage: fscScavengerStart [typeId] [count] |
+| `fscScavengerStats` | Everyone | Collectibles Hunt leaderboard, running hunts and the last results. Usage: fscScavengerStats [reset] |
+| `fscScavengerStatus` | Everyone | Collectibles Hunt status |
 | `fscScavengerStop` | Admin | Stop the active event (despawns remaining items + hotspots) |
 
 ## Seats and emotes

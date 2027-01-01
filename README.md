@@ -22,9 +22,9 @@
 
 ---
 
-**Status:** the newest version is FSCore **1.0.2.19**: **[download it from GitHub Releases](https://github.com/RocklandUSA/FS25_FSCore/releases/latest)**. FSCore is also [on the GIANTS ModHub](https://www.farming-simulator.com/mod.php?mod_id=364584&title=fs2025), where updates arrive later. This repository holds the documentation, the downloads and the public issue tracker, not the source code.
+**Status:** the newest version is FSCore **1.0.2.20**: **[download it from GitHub Releases](https://github.com/RocklandUSA/FS25_FSCore/releases/latest)**. FSCore is also [on the GIANTS ModHub](https://www.farming-simulator.com/mod.php?mod_id=364584&title=fs2025), where updates arrive later. This repository holds the documentation, the downloads and the public issue tracker, not the source code.
 
-## Latest version: 1.0.2.19
+## Latest version: 1.0.2.20
 
 > [!IMPORTANT]
 > **[⬇️ Download the latest FSCore](https://github.com/RocklandUSA/FS25_FSCore/releases/latest)** (`FS25_FSCore.zip` under *Assets*). This is the version to use for single player, for hosting your own game and for servers. ModHub gets each update after GIANTS has reviewed it, so the version there is usually older (1.0.0.0 right now).
@@ -55,7 +55,7 @@
 ## Quick facts
 
 - **Game:** Farming Simulator 25 on PC or Mac, with the latest game update (1.26 or newer)
-- **Version:** 1.0.2.19 on [GitHub Releases](https://github.com/RocklandUSA/FS25_FSCore/releases/latest), 1.0.0.0 on [ModHub](https://www.farming-simulator.com/mod.php?mod_id=364584&title=fs2025) (every version with its notes: [Releases](https://github.com/RocklandUSA/FS25_FSCore/releases))
+- **Version:** 1.0.2.20 on [GitHub Releases](https://github.com/RocklandUSA/FS25_FSCore/releases/latest), 1.0.0.0 on [ModHub](https://www.farming-simulator.com/mod.php?mod_id=364584&title=fs2025) (every version with its notes: [Releases](https://github.com/RocklandUSA/FS25_FSCore/releases))
 - **Author:** RocklandUSA Gaming
 - **Modes:** singleplayer, player-hosted multiplayer and dedicated servers
 - **Languages:** 18, including English, German, French, Polish, Spanish, Italian and Brazilian Portuguese (FSCore follows the game's language)
@@ -80,7 +80,7 @@ Your farm is only the beginning. In FSCore you are a person in a living town.
 - **The mine:** ride the lift down, follow the ore veins with pickaxe and rock drill, lay track for the ore carts, find fossils, geodes and diamonds, smelt ingots at the mine forge and craft jewellery and building materials.
 - **Survive and thrive:** hunger, thirst and fatigue, food that goes stale, farm fridges, storage lockers and crates, a backpack (`F10` or `Alt` + `I`), crafting, shops and fuel stations with hand-nozzle refuelling, and a radial menu (`F9`) for emotes, quick actions and dog commands.
 - **Your own wheels:** dealership with finance, vehicle keys and locks, a personal garage, farm garages, vehicle rentals, a mechanic, and equipment licences (Ag Operator, Truck, Forestry) when the server switches them on.
-- **The great outdoors:** fishing with weather-aware bait and nine species, marina boards and tournaments, rentable boats and rafts, farm dogs adopted from the Pet Shelter, scavenging and salvaging, and the EGG RUN arcade cabinet with daily and all-time high scores.
+- **The great outdoors:** fishing with weather-aware bait and nine species, marina boards and tournaments, rentable boats and rafts, farm dogs adopted from the Pet Shelter, collectibles hunts and salvaging, and the EGG RUN arcade cabinet with daily and all-time high scores.
 - **Seasons and decoration:** Seasonal Street Lights for Christmas, New Year, Lunar New Year, Carnival, Halloween, the harvest and more, plus Map Essentials (vending machines, bins and decorations) on any map.
 
 ## Community projects
