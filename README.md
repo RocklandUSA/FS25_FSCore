@@ -22,9 +22,9 @@
 
 ---
 
-**Status:** the newest version is FSCore **1.0.2.21**: **[download it from GitHub Releases](https://github.com/RocklandUSA/FS25_FSCore/releases/latest)**. FSCore is also [on the GIANTS ModHub](https://www.farming-simulator.com/mod.php?mod_id=364584&title=fs2025), where updates arrive later. This repository holds the documentation, the downloads and the public issue tracker, not the source code.
+**Status:** the newest version is FSCore **1.0.2.22**: **[download it from GitHub Releases](https://github.com/RocklandUSA/FS25_FSCore/releases/latest)**. FSCore is also [on the GIANTS ModHub](https://www.farming-simulator.com/mod.php?mod_id=364584&title=fs2025), where updates arrive later. This repository holds the documentation, the downloads and the public issue tracker, not the source code.
 
-## Latest version: 1.0.2.21
+## Latest version: 1.0.2.22
 
 > [!IMPORTANT]
 > **[⬇️ Download the latest FSCore](https://github.com/RocklandUSA/FS25_FSCore/releases/latest)** (`FS25_FSCore.zip` under *Assets*). This is the version to use for single player, for hosting your own game and for servers. ModHub gets each update after GIANTS has reviewed it, so the version there is usually older (1.0.0.0 right now).
@@ -55,7 +55,7 @@
 ## Quick facts
 
 - **Game:** Farming Simulator 25 on PC or Mac, with the latest game update (1.26 or newer)
-- **Version:** 1.0.2.21 on [GitHub Releases](https://github.com/RocklandUSA/FS25_FSCore/releases/latest), 1.0.0.0 on [ModHub](https://www.farming-simulator.com/mod.php?mod_id=364584&title=fs2025) (every version with its notes: [Releases](https://github.com/RocklandUSA/FS25_FSCore/releases))
+- **Version:** 1.0.2.22 on [GitHub Releases](https://github.com/RocklandUSA/FS25_FSCore/releases/latest), 1.0.0.0 on [ModHub](https://www.farming-simulator.com/mod.php?mod_id=364584&title=fs2025) (every version with its notes: [Releases](https://github.com/RocklandUSA/FS25_FSCore/releases))
 - **Author:** RocklandUSA Gaming
 - **Modes:** singleplayer, player-hosted multiplayer and dedicated servers
 - **Languages:** 18, including English, German, French, Polish, Spanish, Italian and Brazilian Portuguese (FSCore follows the game's language)
